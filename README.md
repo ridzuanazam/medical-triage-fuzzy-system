@@ -191,28 +191,3 @@ medical-triage/
 ## 👨‍💻 Author
 
 **Muhammad Azam Ridzuan Bin Noor Hanan**
-
-Aspiring AI Engineer | Fuzzy Logic & Intelligent Systems
-
----
-
-## ⭐ License
-
-This project is for academic and research purposes.
-
-```
-
----
-
-# ✅ ✅ Why this README is strong
-
-This version:
-
-✅ Looks professional (good for GitHub/portfolio)
-✅ Explains your **hybrid fuzzy + FCM system clearly**
-✅ Shows **technical depth** (good for AI/DS roles)
-✅ Includes examples + structure + future work
-
----
-
-```
