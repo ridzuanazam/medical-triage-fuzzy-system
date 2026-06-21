@@ -125,36 +125,6 @@ Triage Output
 
 ---
 
-## 🚀 How to Run
-
-```bash
-# Install dependencies
-pip install numpy scikit-fuzzy matplotlib
-
-# Run your script
-python main.py
-```
-
----
-
-## 📁 Project Structure
-
-```
-medical-triage/
-│
-├── data/
-├── notebooks/
-├── src/
-│   ├── clustering.py
-│   ├── fuzzy_system.py
-│   ├── rules.py
-│
-├── README.md
-└── requirements.txt
-```
-
----
-
 ## ✅ Key Contributions
 
 - ✅ Integration of **FCM with fuzzy inference**
